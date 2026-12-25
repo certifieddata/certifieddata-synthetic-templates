@@ -1,5 +1,10 @@
 # certifieddata-synthetic-templates
 
+## Direction: agent acquisition and evidence
+
+Make template metadata, intended use, constraints, licensing and provenance discoverable to developers and agents. Roadmap: align published template schemas with the actual generator, expose versioned CDR-compatible evidence where supported, and add reproducible examples. Do not claim that generated data is automatically accurate, private or compliant.
+
+
 Public, forkable **template definitions** for the CertifiedData synthetic dataset generator. Every template here maps 1:1 to a runnable scenario on [certifieddata.io/generate](https://certifieddata.io/generate). Fork this repo to propose new templates or adapt existing ones for your own workloads.
 
 > Dataset Generation is one of three CertifiedData pillars. Each generated dataset ships with an Ed25519-signed certificate proving when, how, and from what template it was produced. Verification uses the same signing root as the Decision Ledger and Agent Commerce receipts.
